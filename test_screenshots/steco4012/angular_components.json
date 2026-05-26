@@ -1,0 +1,17 @@
+[
+  "app-add-new-event-flyout",
+  "app-add-new-title-flyout",
+  "app-base-flyout",
+  "app-calendar-grid",
+  "app-calendar-legend",
+  "app-event-detail-flyout",
+  "app-filter-panel",
+  "app-header",
+  "app-loader",
+  "app-main-layout",
+  "app-root",
+  "app-sidebar",
+  "app-toast",
+  "app-week-date-picker",
+  "router-outlet"
+]

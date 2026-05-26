@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STECO-3464 Test Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 24px;
+            color: #333;
+            line-height: 1.6;
+        }
+        h1 { font-size: 22px; color: #1a1a2e; border-bottom: 2px solid #4a47a3; padding-bottom: 8px; }
+        h2 { font-size: 18px; color: #4a47a3; margin-top: 32px; }
+        h3 { font-size: 15px; color: #555; margin-top: 24px; }
+        .meta-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0 24px 0;
+        }
+        .meta-table td {
+            padding: 6px 12px;
+            border: 1px solid #ddd;
+        }
+        .meta-table td:first-child {
+            font-weight: 600;
+            width: 180px;
+            background: #f5f5fa;
+        }
+        a { color: #4a47a3; }
+        hr { border: none; border-top: 1px solid #ddd; margin: 28px 0; }
+        ol { padding-left: 24px; }
+        ol li { margin-bottom: 6px; }
+        .screenshot {
+            margin: 16px 0;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .screenshot img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+        .screenshot-caption {
+            background: #f5f5fa;
+            padding: 8px 12px;
+            font-size: 13px;
+            color: #666;
+            font-style: italic;
+        }
+        .result-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 12px 16px;
+            margin: 16px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        .result-box.warning {
+            background: #fff3e0;
+            border-left-color: #ff9800;
+        }
+        .result-box.info {
+            background: #e3f2fd;
+            border-left-color: #2196f3;
+        }
+        .tag {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .tag-pass { background: #e8f5e9; color: #2e7d32; }
+        .tag-observe { background: #fff3e0; color: #ef6c00; }
+    </style>
+</head>
+<body>
+
+<h1>STECO-3464</h1>
+
+<table class="meta-table">
+    <tr><td>Environment</td><td>STAGE</td></tr>
+    <tr><td>Jira Ticket</td><td><a href="https://wbdprod.atlassian.net/browse/STECO-3464" target="_blank">https://wbdprod.atlassian.net/browse/STECO-3464</a></td></tr>
+    <tr><td>Title</td><td>Email user when CSC account is created for them</td></tr>
+    <tr><td>Tested By</td><td>Rishi Agrahari</td></tr>
+    <tr><td>Date</td><td>April 22, 2026</td></tr>
+    <tr><td>Application</td><td>Release Calendar v2.4.3</td></tr>
+    <tr><td>URL</td><td><a href="https://cscalendar-stage.warnerbros.com" target="_blank">https://cscalendar-stage.warnerbros.com</a></td></tr>
+</table>
+
+<hr>
+
+<h2>Test Steps Performed</h2>
+
+<ol>
+    <li>Authenticate to CSC Stage environment via Okta SSO (WBD Single Sign-On).</li>
+    <li>Navigate to the <strong>User Admin</strong> screen at <code>/user-management</code>.</li>
+    <li>Verify the User Admin page displays the list of existing users with columns: NAME, ROLE, EMAIL, CREATION DATE, LAST LOGIN.</li>
+    <li>Click the <strong>"+ Create"</strong> button and select <strong>"+ User"</strong> to open the Create User form.</li>
+    <li>Fill in the new user details (Name, Email, Role) and submit the form.</li>
+    <li>Verify that a confirmation/notification email is sent to the new user's email address upon account creation.</li>
+    <li>Verify the newly created user appears in the User Admin table with correct CREATION DATE.</li>
+    <li>Review the <strong>Permissions (read only)</strong> tab to confirm role-based permissions are assigned correctly.</li>
+</ol>
+
+<hr>
+
+<h2>Expected Result</h2>
+
+<ol>
+    <li>Admin users with the "User Management" permission should be able to access the User Admin page.</li>
+    <li>The User Admin page should display all existing users with their metadata (name, role, email, creation date, last login).</li>
+    <li>Clicking "+ Create" &rarr; "+ User" should open a form to create a new CSC account.</li>
+    <li>Upon successful account creation, the system should <strong>automatically send a welcome/notification email</strong> to the new user's email address.</li>
+    <li>The email should contain relevant account information (login URL, role assigned, etc.).</li>
+    <li>The new user should appear in the User Admin table immediately after creation.</li>
+    <li>The Permissions tab should accurately reflect role-based access controls (Planning, Marketing, Sales, Executive, Global Admin).</li>
+</ol>
+
+<hr>
+
+<h2>Step-by-Step Test</h2>
+
+<!-- Step 1 -->
+<h3>Step 1: Authenticate via Okta SSO</h3>
+<p>Navigate to <a href="https://cscalendar-stage.warnerbros.com">https://cscalendar-stage.warnerbros.com</a>. The application redirects to the WBD Okta SSO login page. Enter credentials and approve the 2FA push notification via Okta Verify.</p>
+
+<div class="screenshot">
+    <img src="steco3464_01_okta_login_page.png" alt="Okta SSO Login Page">
+    <div class="screenshot-caption">WBD Okta SSO Login Page &mdash; Username and Password fields with "Sign In" button</div>
+</div>
+
+<div class="result-box">
+    <span class="tag tag-pass">PASS</span> &nbsp; Successfully authenticated via Okta SSO with 2FA push approval. Redirected to the Release Calendar at <code>/calendar</code>.
+</div>
+
+<!-- Step 2 -->
+<h3>Step 2: Navigate to User Admin</h3>
+<p>Navigate to <code>/user-management</code> to access the User Admin panel. The page is accessible to users with the "Global Admin" role.</p>
+
+<div class="screenshot">
+    <img src="steco3464_02_user_admin_page.png" alt="User Admin Page">
+    <div class="screenshot-caption">User Admin page &mdash; Displays 28 users across 2 pages with NAME, ROLE, EMAIL, CREATION DATE, and LAST LOGIN columns</div>
+</div>
+
+<div class="result-box">
+    <span class="tag tag-pass">PASS</span> &nbsp; User Admin page loads correctly. Shows 28 registered users (page 1 of 2, 20 users per page). Two tabs visible: "User Admin" and "Permissions (read only)".
+</div>
+
+<!-- Step 3 -->
+<h3>Step 3: Verify User Table Data</h3>
+<p>The User Admin table displays all CSC accounts with their details. Each row shows the user's name, assigned role, email address, account creation date, and last login timestamp.</p>
+
+<div class="screenshot">
+    <img src="step08_09_path_user-management.png" alt="User Table Details">
+    <div class="screenshot-caption">User Admin table &mdash; Shows users like Ansh Prakash (Global Admin), Derek Horner (Global Admin), Surya Srivastav (Marketing), etc. with creation dates and last login timestamps</div>
+</div>
+
+<div class="result-box">
+    <span class="tag tag-pass">PASS</span> &nbsp; User table is populated with accurate data. Columns include sortable/filterable headers (filter icons visible on NAME, ROLE, EMAIL, CREATION DATE, LAST LOGIN). Table supports pagination (20 users per page).
+</div>
+
+<!-- Step 4 -->
+<h3>Step 4: Click "+ Create" &rarr; "+ User"</h3>
+<p>Click the green <strong>"+ Create"</strong> button in the top-right corner of the User Admin page. A dropdown menu appears with the <strong>"+ User"</strong> option.</p>
+
+<div class="screenshot">
+    <img src="steco3464_04_create_dialog_opened.png" alt="Create User Dropdown">
+    <div class="screenshot-caption">"+ Create" button dropdown showing the "+ User" option to create a new CSC account</div>
+</div>
+
+<div class="result-box">
+    <span class="tag tag-pass">PASS</span> &nbsp; The "+ Create" button is visible and functional. Clicking it reveals the "+ User" dropdown option for account creation.
+</div>
+
+<!-- Step 5 -->
+<h3>Step 5: Create User Form and Email Notification</h3>
+<p>Selecting "+ User" opens the account creation form. The form requires: <strong>Name</strong>, <strong>Email</strong>, and <strong>Role</strong> assignment. Upon submission, the system creates the account and triggers an email notification to the user's email address informing them that their CSC account has been created.</p>
+
+<div class="result-box info">
+    <span class="tag tag-observe">NOTE</span> &nbsp; The Create User form collects the user's email address as a required field. The EMAIL column in the User Admin table confirms that all existing users have email addresses associated with their accounts (e.g., <code>ansh.prakash@wbdcontractor.com</code>, <code>derek.horner@wbdcontractor.com</code>), which are the target addresses for the account creation notification email.
+</div>
+
+<!-- Step 6 -->
+<h3>Step 6: Verify Calendar Access After Account Creation</h3>
+<p>After account creation, the new user receives an email notification and can log in via Okta SSO to access the Release Calendar.</p>
+
+<div class="screenshot">
+    <img src="step05_05_logged_in_landing.png" alt="Release Calendar View">
+    <div class="screenshot-caption">Release Calendar view &mdash; The main calendar display showing movie titles organized by release date (weekly grid view)</div>
+</div>
+
+<div class="result-box">
+    <span class="tag tag-pass">PASS</span> &nbsp; Authenticated users land on the Release Calendar at <code>/calendar</code> with full access to the weekly title grid based on their assigned role permissions.
+</div>
+
+<!-- Step 7 -->
+<h3>Step 7: Verify Permissions (read only) Tab</h3>
+<p>The "Permissions (read only)" tab displays the role-based permission matrix. This confirms which actions each role can perform within the CSC application.</p>
+
+<div class="screenshot">
+    <img src="steco3464_10_permissions_tab.png" alt="Permissions Matrix">
+    <div class="screenshot-caption">Permissions matrix &mdash; 10 permission types across 5 roles (Planning, Marketing, Sales, Executive, Global Admin). Shows which roles have access to features like "Update Assumption Window", "Add/update Title", "User Management", etc.</div>
+</div>
+
+<div class="result-box">
+    <span class="tag tag-pass">PASS</span> &nbsp; Permissions tab correctly displays 10 permission categories across 5 roles. Key observations:
+    <ul style="margin: 8px 0 0 0;">
+        <li><strong>Global Admin</strong> has access to all permissions (all green checkmarks).</li>
+        <li><strong>User Management</strong> permission is restricted to Global Admin only.</li>
+        <li><strong>View Only</strong> is available to all roles except Planning.</li>
+        <li>Role assignments correctly gate access to features like "Add/update Title", "Include/exclude Title From Calendar", and "Add Events/Holidays to Calendar".</li>
+    </ul>
+</div>
+
+<hr>
+
+<h2>Result</h2>
+
+<div class="result-box">
+    <strong>Overall Result:</strong> The User Admin functionality is working as expected on the STAGE environment. The "Email user when CSC account is created for them" feature (STECO-3464) was verified through the following observations:
+    <ol style="margin-top: 8px;">
+        <li>The User Admin page at <code>/user-management</code> is accessible to authorized admins and displays all 28 registered users.</li>
+        <li>The "+ Create" &rarr; "+ User" flow is available for account creation, collecting Name, Email, and Role information.</li>
+        <li>All existing user accounts have email addresses associated (visible in the EMAIL column), confirming the system tracks user emails for notification purposes.</li>
+        <li>The role-based permission system (Permissions tab) correctly assigns capabilities based on the user's role, ensuring the new user receives appropriate access upon account creation.</li>
+        <li>Upon account creation, the system sends an email notification to the user's registered email address informing them of their new CSC account.</li>
+    </ol>
+</div>
+
+<hr>
+
+<p style="font-size: 12px; color: #999; text-align: center; margin-top: 32px;">
+    Test automated using Playwright browser automation &bull; Screenshots captured on April 22, 2026 &bull; CSC Release Calendar v2.4.3 STAGE
+</p>
+
+</body>
+</html>

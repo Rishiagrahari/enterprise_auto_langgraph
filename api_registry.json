@@ -1,0 +1,411 @@
+{
+  "generated_at": "2026-02-22T22:05:54.760994+00:00",
+  "target_url": "https://cscalendar-stage.warnerbros.com",
+  "api_gateway_url": "https://cscalendar-api-stage.warnerbros.com",
+  "api_title": "WB CSC Calendar API",
+  "api_version": "stage",
+  "source": "openapi_spec",
+  "total_endpoints": 25,
+  "endpoints": [
+    {
+      "method": "PUT",
+      "path": "/assumptions/edit",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "edit-assumptions-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/EditAssumptionsRequest"
+      },
+      "response_schema": null,
+      "operation_id": "editAssumptions"
+    },
+    {
+      "method": "POST",
+      "path": "/title",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-create-title-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/CscCreateTitleRequest"
+      },
+      "response_schema": null,
+      "operation_id": "createTitle"
+    },
+    {
+      "method": "POST",
+      "path": "/title/update",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-update-title-details-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/CscUpdateTitleDetailsRequest"
+      },
+      "response_schema": null,
+      "operation_id": "updateTitleDetails"
+    },
+    {
+      "method": "POST",
+      "path": "/title/manual/update",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-manual-title-update-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/CscManualTitleUpdateRequest"
+      },
+      "response_schema": null,
+      "operation_id": "updateManualTitle"
+    },
+    {
+      "method": "POST",
+      "path": "/saml/acs",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "saml-controller"
+      ],
+      "parameters": [
+        {
+          "name": "SAMLResponse",
+          "in": "query",
+          "required": false,
+          "type": "string",
+          "description": ""
+        },
+        {
+          "name": "RelayState",
+          "in": "query",
+          "required": false,
+          "type": "string",
+          "description": ""
+        }
+      ],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "handleSamlResponsePost"
+    },
+    {
+      "method": "POST",
+      "path": "/event",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-create-event-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/CscCreateEventRequest"
+      },
+      "response_schema": null,
+      "operation_id": "createEvent"
+    },
+    {
+      "method": "POST",
+      "path": "/calendar/title-filter",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "calendar-full-titles-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/CalendarFullTitlesRequest"
+      },
+      "response_schema": null,
+      "operation_id": "getFullTitles"
+    },
+    {
+      "method": "POST",
+      "path": "/calendar-filter",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "calendar-filter-search-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": {
+        "$ref": "#/components/schemas/CalendarFilterRequest"
+      },
+      "response_schema": null,
+      "operation_id": "getCalendarFilter"
+    },
+    {
+      "method": "GET",
+      "path": "/user/profile",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-user-profile-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "getUserProfile"
+    },
+    {
+      "method": "GET",
+      "path": "/unconfirmed-dates-passed",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "unconfirmed-dates-notification-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "sendUnconfirmedDatesPassedEmails"
+    },
+    {
+      "method": "GET",
+      "path": "/unconfirmed-dates-passed/weekly",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "unconfirmed-dates-weekly-job-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "sendUnconfirmedDatesPassedWeeklyEmails"
+    },
+    {
+      "method": "GET",
+      "path": "/title/details",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-fetch-title-details-by-id-controller"
+      ],
+      "parameters": [
+        {
+          "name": "titleId",
+          "in": "query",
+          "required": true,
+          "type": "integer(int32)",
+          "description": ""
+        }
+      ],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchTitleSearch"
+    },
+    {
+      "method": "GET",
+      "path": "/title-view",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-fetch-all-titles-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchTitles"
+    },
+    {
+      "method": "GET",
+      "path": "/theatrical-date-change",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "theatrical-date-change-notification-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "sendTheatricalDateChangeEmails"
+    },
+    {
+      "method": "GET",
+      "path": "/streaming-partner-email",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "streaming-partner-notification-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchDetails"
+    },
+    {
+      "method": "GET",
+      "path": "/search",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "fetch-title-search-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchTitleSearch_1"
+    },
+    {
+      "method": "GET",
+      "path": "/page/data",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-page-data-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "getPageData"
+    },
+    {
+      "method": "GET",
+      "path": "/formats/details",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-fetch-format-details-controller"
+      ],
+      "parameters": [
+        {
+          "name": "request",
+          "in": "query",
+          "required": true,
+          "type": "CscFetchFormatDetailsRequest",
+          "description": ""
+        }
+      ],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchFormats"
+    },
+    {
+      "method": "GET",
+      "path": "/filter",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "fetch-filter-details-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchFilters"
+    },
+    {
+      "method": "GET",
+      "path": "/event-data",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "event-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "getAllEventsResponse"
+    },
+    {
+      "method": "GET",
+      "path": "/duplicate-weekly-title-change",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "duplicate-title-weekly-job-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchTitles_1"
+    },
+    {
+      "method": "GET",
+      "path": "/duplicate-daily-title-change",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "duplicate-title-notification-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchTitles_2"
+    },
+    {
+      "method": "GET",
+      "path": "/calendar-view",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "calendar-view-controller"
+      ],
+      "parameters": [
+        {
+          "name": "releaseDate",
+          "in": "query",
+          "required": false,
+          "type": "string",
+          "description": ""
+        },
+        {
+          "name": "scrollFlag",
+          "in": "query",
+          "required": false,
+          "type": "boolean",
+          "description": ""
+        },
+        {
+          "name": "scrollPast",
+          "in": "query",
+          "required": false,
+          "type": "boolean",
+          "description": ""
+        }
+      ],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "getCalendarView"
+    },
+    {
+      "method": "GET",
+      "path": "/audit",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "csc-fetch-audit-details-controller"
+      ],
+      "parameters": [
+        {
+          "name": "titleId",
+          "in": "query",
+          "required": true,
+          "type": "integer(int32)",
+          "description": ""
+        }
+      ],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchAudits"
+    },
+    {
+      "method": "GET",
+      "path": "/assumptions",
+      "summary": "",
+      "description": "",
+      "tags": [
+        "view-assumptions-controller"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "fetchAssumptionsView"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<body>
+  <app-root>
+    <router-outlet>
+    <app-main-layout>
+      <div class="min-h-screen bg-background flex flex-col">
+        <app-header>
+          <header class="p-8 sm:p-14 sticky top-0 z-20 mb-32 bg-background">
+        <div class="flex flex-1 relative">
+          <app-sidebar>
+          <main class="flex-1 min-w-0 overflow-x-hidden ml-0 md:ml-96 mr-0 md:mr-32">
+        <app-filter-panel>
+      <app-loader>
+      <app-event-detail-flyout>
+        <app-base-flyout>
+        <app-toast>
+          <div class="fixed top-0 right-0 p-3 z-[2000] space-y-3 pointer-events-no">
+  <link>
+  <link>
+  <link>
+  <link>
+  <link>
+  <link>
+  <link>
+  <link>
+  <link>
+  <link>
+  <script>
+  <script>

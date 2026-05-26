@@ -1,0 +1,3327 @@
+{
+  "generated_at": "2026-04-10T05:52:49.794073+00:00",
+  "target_url": "https://tdp-dev.warnerbros.com",
+  "api_gateway_url": "https://tdp-api-dev.warnerbros.com",
+  "base_path": "",
+  "api_title": "WB Theatrical Distribution Portal API",
+  "api_version": "dev",
+  "source": "network_recording",
+  "total_endpoints": 221,
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/booking/booking-details",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/booking-details",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/booking-status",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/booking-status",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/bookings",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/bookings",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/cancel-booking",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/cancel-booking",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/classics",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/classics",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/co-feature",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/co-feature",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/edit-booking",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/edit-booking",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/edit-gs-booking",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/edit-gs-booking",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/group-sales",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/group-sales",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/myscreenbookingdata",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/myscreenbookingdata",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/play-week-info",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/play-week-info",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/booking/resend",
+      "full_url": "https://tdp-api-dev.warnerbros.com/booking/resend",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "booking"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/admin/carousel/maincarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/admin/carousel/maincarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/admin/carousel/subcarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/admin/carousel/subcarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/admin/deletemaincarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/admin/deletemaincarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/admin/deletesubcarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/admin/deletesubcarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/admin/maincarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/admin/maincarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/admin/subcarouselheader",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/admin/subcarouselheader",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/assets/update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/assets/update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/carousel-line-change-order",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/carousel-line-change-order",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/carousel/maincarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/carousel/maincarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/carousel/subcarousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/carousel/subcarousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/catalog-url",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/catalog-url",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/change-order",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/change-order",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/delete-related-title",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/delete-related-title",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/delete-related-tv-title",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/delete-related-tv-title",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/faq-video",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/faq-video",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/faq-video/delete",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/faq-video/delete",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/faq-video/update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/faq-video/update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/faq/delete",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/faq/delete",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/genres",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/genres",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/get-carousels",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/get-carousels",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/image-upload",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/image-upload",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/images",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/images",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/login-image",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/login-image",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/maincarousel-change-order",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/maincarousel-change-order",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/related-change-order",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/related-change-order",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/related-header-update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/related-header-update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/related-tv-change-order",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/related-tv-change-order",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/related-tv-header-update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/related-tv-header-update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/related-tv-title",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/related-tv-title",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/resolution",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/resolution",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/save-related-title",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/save-related-title",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/search-carousel",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/search-carousel",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/suggested-video",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/suggested-video",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/suggested-videos",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/suggested-videos",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/suggestedvideo/delete",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/suggestedvideo/delete",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/title/update-one-sheet",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/title/update-one-sheet",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/title/update-tv-one-sheet",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/title/update-tv-one-sheet",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/trailer",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/trailer",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/trailer/delete",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/trailer/delete",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/trailer/update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/trailer/update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/tv-genre",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/tv-genre",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/updatefaq",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/updatefaq",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/cdm/view-get-carousels",
+      "full_url": "https://tdp-api-dev.warnerbros.com/cdm/view-get-carousels",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "cdm"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/filmDetails",
+      "full_url": "https://tdp-api-dev.warnerbros.com/filmDetails",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "api"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/TBD-Rights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/TBD-Rights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/buyingCircuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/buyingCircuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/canada-state-cities",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/canada-state-cities",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/competitive-titles",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/competitive-titles",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/cosmos-rights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/cosmos-rights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/countries",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/countries",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/distributor-search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/distributor-search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/exhibitor-circuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/exhibitor-circuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/film-color",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/film-color",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/first-run-rights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/first-run-rights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/gs-theatres-circuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/gs-theatres-circuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/gs-titles",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/gs-titles",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/intlNotAvailDatesByMpm",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/intlNotAvailDatesByMpm",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/intlRights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/intlRights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/local-language",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/local-language",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/media-formats",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/media-formats",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/mediaformat",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/mediaformat",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/mpaa-ratings",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/mpaa-ratings",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/owningCircuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/owningCircuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/payingCircuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/payingCircuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/refreshrights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/refreshrights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/refreshrights-tv",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/refreshrights-tv",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/region-country",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/region-country",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/release",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/release",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/season-trailer",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/season-trailer",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/state-cities",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/state-cities",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/submit-oor",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/submit-oor",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/theatre-list",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/theatre-list",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/theatres",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/theatres",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/theatres-circuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/theatres-circuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/time-zones",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/time-zones",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/title/update-title-rights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/title/update-title-rights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/titles",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/titles",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/titles/advance-search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/titles/advance-search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/titles/catalog-search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/titles/catalog-search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/titles/media-search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/titles/media-search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/tv-advance-search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/tv-advance-search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/tv-filters",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/tv-filters",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/update-default-format",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/update-default-format",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/update-image",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/update-image",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/update-resolution",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/update-resolution",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/master/us-state-cities",
+      "full_url": "https://tdp-api-dev.warnerbros.com/master/us-state-cities",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "master"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/payments/payment-sso",
+      "full_url": "https://tdp-api-dev.warnerbros.com/payments/payment-sso",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "payments"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/request-booking",
+      "full_url": "https://tdp-api-dev.warnerbros.com/request-booking",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "api"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/bookings/audit-history",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/bookings/audit-history",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/dp-filters",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/dp-filters",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/dp-releasename",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/dp-releasename",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/dp-update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/dp-update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/email-preview",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/email-preview",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/email-preview-filters",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/email-preview-filters",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/exhibitor-payer",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/exhibitor-payer",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/holdover-req",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/holdover-req",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/holdover-update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/holdover-update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/holdovers",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/holdovers",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/holdovers/re-trigger",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/holdovers/re-trigger",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/theatre-req",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/theatre-req",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/theatre/dma",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/theatre/dma",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/theatre/film-buyer",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/theatre/film-buyer",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/theatres",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/theatres",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/admin/transaction-history",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/admin/transaction-history",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alert/payment-view",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alert/payment-view",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alerts",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alerts",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alerts/bookings",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alerts/bookings",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alerts/cancel-dp",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alerts/cancel-dp",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alerts/distribution-plan",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alerts/distribution-plan",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alerts/holdovers",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alerts/holdovers",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/alerts/payments",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/alerts/payments",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/booking/booking-management",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/booking/booking-management",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/booking/myscreen",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/booking/myscreen",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/booking/playweek",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/booking/playweek",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/bookings/audit-history",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/bookings/audit-history",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/bookings/weeks",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/bookings/weeks",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dashboard",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dashboard",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/actions",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/actions",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/admin",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/admin",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/admin/audit-history",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/admin/audit-history",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/admin/comparative",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/admin/comparative",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/audit-history",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/audit-history",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/comparative",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/comparative",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/dashboard",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/dashboard",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/deleteDraft",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/deleteDraft",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/dp-validate",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/dp-validate",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/filters",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/filters",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/media-format",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/media-format",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/release-name",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/release-name",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/releaseInfo",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/releaseInfo",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/retrigger",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/retrigger",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/submit",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/submit",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/theatre-details",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/theatre-details",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/dp/wbd-status",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/dp/wbd-status",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/exhibitor-theatres",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/exhibitor-theatres",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/exhibitor/alert",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/exhibitor/alert",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/exhibitor/holdover-filters",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/exhibitor/holdover-filters",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/finance/customer-statement",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/finance/customer-statement",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/actions",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/actions",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/approval-status",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/approval-status",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/delete-draft",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/delete-draft",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/hold-types",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/hold-types",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/playweek",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/playweek",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/status",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/status",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdover/theatre-list",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdover/theatre-list",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/holdovers",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/holdovers",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/intl-territory/dashboard",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/intl-territory/dashboard",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/intl-tt/alerts",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/intl-tt/alerts",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/licensee/alerts",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/licensee/alerts",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/nth-market-sector",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/nth-market-sector",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/payment",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/payment",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/payment-history/paying-circuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/payment-history/paying-circuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/payment/transaction-history",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/payment/transaction-history",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/paymentSSO",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/paymentSSO",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/paymentSSOPOC",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/paymentSSOPOC",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/preview-submit",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/preview-submit",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/right/refresh",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/right/refresh",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/statement/add-account",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/statement/add-account",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/statement/pay-full",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/statement/pay-full",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/statement/pay-selected",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/statement/pay-selected",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/statement/pdf-export",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/statement/pdf-export",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/territory-lang-change",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/territory-lang-change",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre-pref",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre-pref",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre-pref/Delete",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre-pref/Delete",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre-pref/remove",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre-pref/remove",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre-pref/rename",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre-pref/rename",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre-req",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre-req",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre/dma",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre/dma",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre/film-buyer",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre/film-buyer",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre/screen-details",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre/screen-details",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/theatre/type",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/theatre/type",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/tv-rights/export-searchresult",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/tv-rights/export-searchresult",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/tv-rights/override",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/tv-rights/override",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/tv-rights/override-search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/tv-rights/override-search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/tv-rights/search",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/tv-rights/search",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/tv-rights/tbd",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/tv-rights/tbd",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/user-preference",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/user-preference",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/user/paying-circuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/user/paying-circuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/users",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/users",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/world-wide-rights",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/world-wide-rights",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/world-wide-rights/modify",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/world-wide-rights/modify",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/world-wide-rights/new",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/world-wide-rights/new",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/tranx/worldwide-rights/not-avail-export",
+      "full_url": "https://tdp-api-dev.warnerbros.com/tranx/worldwide-rights/not-avail-export",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "tranx"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/avatarList",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/avatarList",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/check-users",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/check-users",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/country",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/country",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/external/edit",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/external/edit",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/internal/edit",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/internal/edit",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/language-preference",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/language-preference",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/licensee/edit",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/licensee/edit",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/login",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/login",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/profile-update",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/profile-update",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/profile/change-request",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/profile/change-request",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/profile/request-detail",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/profile/request-detail",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/profile/request-status",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/profile/request-status",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/register/employee",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/register/employee",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/register/exhibitor",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/register/exhibitor",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/register/licensee",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/register/licensee",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/territory-language",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/territory-language",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/title-type",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/title-type",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/translates",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/translates",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/update-users",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/update-users",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/user-circuits",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/user-circuits",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/user-logout",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/user-logout",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/user-preference",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/user-preference",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/user-profiles",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/user-profiles",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/user-register-translate",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/user-register-translate",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    },
+    {
+      "method": "GET",
+      "path": "/user/user-roles",
+      "full_url": "https://tdp-api-dev.warnerbros.com/user/user-roles",
+      "summary": "",
+      "description": "Extracted from frontend JS bundle",
+      "tags": [
+        "user"
+      ],
+      "parameters": [],
+      "request_body_schema": null,
+      "response_schema": null,
+      "operation_id": "",
+      "source": "js_bundle"
+    }
+  ]
+}

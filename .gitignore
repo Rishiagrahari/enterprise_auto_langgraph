@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets & tokens
+.env
+.token_cache.json
+.tdp_token_cache.json
+captured_cookies.json
+
+# IDE
+.cursor/
+.vscode/
+
+# Heavy/generated files
+recordings/
+uv.lock
+
+# Notebooks with secrets
+roghWorkNotebook.ipynb
+groqTesting.ipynb
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
